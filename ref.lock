@@ -1,0 +1,31 @@
+# ref.lock — managed by ref. REQUIRED whenever a managed region exists.
+#
+# THIS FILE IS NOT REGENERABLE. `resolved` and `synced` are HISTORY, not derived
+# state: deleting this file and re-syncing silently re-resolves floating pins to
+# today and discards reproducibility. Commit it. Do not `rm` it to fix a
+# conflict — resolve the conflict and run `ref sync`.
+version = 1
+token       = "ref"
+
+[[ref]]
+file        = "profile/README.md"
+name        = "overview"
+from        = "gh:withre/about//README.md"
+select      = "overview"
+pin         = "main"
+resolved    = "main@b5a8213126436beba623fe1ea1aeb2c3685a4599"
+indent      = "align"
+newline     = "lf"
+fenced      = true
+block_lines = 15
+block_bytes = 858
+block_hash  = "sha256:80ade8eb5fbeee3624b34174e7dbd520ad77b0cf79c2f12213ca5e8c1cfe21bd"
+source_hash = "sha256:80ade8eb5fbeee3624b34174e7dbd520ad77b0cf79c2f12213ca5e8c1cfe21bd"
+commit      = "b5a8213126436beba623fe1ea1aeb2c3685a4599"
+synced      = "2026-12-30"
+
+  [ref.fetch]
+  backend     = "git"
+  remote      = "https://github.com/withre/about.git"
+  path        = "README.md"
+  cache       = "blob:71a23ca1bc7a010f5d6fdabaf5cc64dca4b41fde"
