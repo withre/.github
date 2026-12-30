@@ -13,19 +13,19 @@ name        = "overview"
 from        = "gh:withre/about//README.md"
 select      = "overview"
 pin         = "main"
-resolved    = "main@b5a8213126436beba623fe1ea1aeb2c3685a4599"
+resolved    = "main@abc95e2184f98cf4ca398283924a91b8032b858d"
 indent      = "align"
 newline     = "lf"
 fenced      = true
 block_lines = 15
-block_bytes = 858
-block_hash  = "sha256:80ade8eb5fbeee3624b34174e7dbd520ad77b0cf79c2f12213ca5e8c1cfe21bd"
-source_hash = "sha256:80ade8eb5fbeee3624b34174e7dbd520ad77b0cf79c2f12213ca5e8c1cfe21bd"
-commit      = "b5a8213126436beba623fe1ea1aeb2c3685a4599"
+block_bytes = 768
+block_hash  = "sha256:392f2bdafd6e0291b6aaa666edcfe140e4774f3aa8d4202a4fb0b7fc3465c70a"
+source_hash = "sha256:392f2bdafd6e0291b6aaa666edcfe140e4774f3aa8d4202a4fb0b7fc3465c70a"
+commit      = "abc95e2184f98cf4ca398283924a91b8032b858d"
 synced      = "2026-12-30"
 
   [ref.fetch]
   backend     = "git"
   remote      = "https://github.com/withre/about.git"
   path        = "README.md"
-  cache       = "blob:71a23ca1bc7a010f5d6fdabaf5cc64dca4b41fde"
+  cache       = "blob:f318a7793e9bd9e7295ce153af73da69ea4c238a"
